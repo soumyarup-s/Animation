@@ -66,11 +66,7 @@ This project helps you understand:
 
 ## 📸 Preview
 
-> Add screenshots or GIFs here.
-
-```
-assets/preview.gif
-```
+> ....
 
 ## 🤝 Contributing
 
